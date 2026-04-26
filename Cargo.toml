@@ -1,0 +1,18 @@
+[package]
+name = "bot_tender_ver_2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full", "macros", "rt-multi-thread"] }
+
+reqwest = { version = "0.11", features = ["json","cookies","gzip","brotli", "rustls-tls", "multipart"] }
+
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+dotenv = "0.15"
+chrono = "0.4.43"
+actix-web = "4.13.0"
+futures = "0.3"
